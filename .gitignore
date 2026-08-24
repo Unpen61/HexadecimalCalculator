@@ -1,0 +1,94 @@
+# ============================================================
+# .gitignore for Visual Studio C++ Projects
+# ============================================================
+
+# ---- Visual Studio IDE / cache ----
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ---- Build output directories ----
+x64/
+x86/
+Debug/
+Release/
+Debug-*/
+Release-*/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+[Rr]eleasePublic/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ---- Visual Studio intermediate / temp ----
+Hexadeci.*/
+*.db
+*.db-shm
+*.db-wal
+*.ipch
+*.iobj
+*.ipdb
+*.aps
+*.ncb
+*.opensdf
+*.opendb
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.bak
+*.tmp
+
+# ---- Compiler/linker intermediate files ----
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.idb
+*.bsc
+*.bsc
+*.tlog
+
+# ---- Other build artifacts ----
+*.exe
+*.dll
+*.lib
+*.exp
+*.map
+*.pdb
+*.bin
+
+# ---- Runtime / other ----
+*.cache
+*.psess
+*.vsp
+*.vspx
+*.saop
+*.vspscc
+*.vssscc
+*.diagcab
+*.diagcfg
+*.rul
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.pfx
+*.rdl.data
+
+# ---- OS files ----
+Thumbs.db
+.DS_Store
+
+# ============================================================
